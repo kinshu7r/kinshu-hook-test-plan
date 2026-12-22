@@ -1,4 +1,4 @@
-# Hook Test Plan
+# Plan a three-hook Reels or Shorts test with Hook Test Plan
 
 Compare three short hooks while holding the body, caption, and audience fixed.
 
@@ -20,7 +20,13 @@ Provide three different IDs and opening lines with integer seconds from 1 to 5. 
 
 ## Use in Claude
 
-Upload the matching ZIP as a custom skill, then enable it. Use the prompt in SKILL.md.
+Get the skill ZIP from [Releases](https://github.com/kinshu7r/kinshu-hook-test-plan/releases), or open the [ZIP tracked in this repository](kinshu-hook-test-plan.zip) and use **Download raw file**. Upload the ZIP from Claude's **Plugins → Add → Upload plugin**, or **Customize → Skills** if that is the interface you see. Enable it and try the prompt in [SKILL.md](SKILL.md). See the [Claude upload guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Test one property tour opening
+
+1. Cut three opening clips for the same property tour. Keep the rest of the reel and its targeting consistent, and record any detail you deliberately vary.
+2. Copy [example.json](example.json). Replace its opening lines and slots. Use three different posting times with explicit UTC offsets. The tool assigns the earliest slot to the first hook in the file.
+3. Compare the same retention metric and reporting window for each variant. Note differences in distribution or posting day when interpreting the result. The command produces a schedule for review. Publication and choosing a winner require separate decisions.
 
 ## Example result
 
